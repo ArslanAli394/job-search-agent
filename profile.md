@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Arslan Ali
+- City: Lahore, Pakistan (looking for remote work)
+- Looking for: DevOps Engineer
+- Skills: Python, SQL, Git, Docker, CICD, Grafana, Promethues, Azure DevOps, AWS
+- Projects: CICD pipeline for automate release and validation
+- Experience: 3 years
 - Languages: Urdu, English
